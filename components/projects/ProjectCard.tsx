@@ -46,7 +46,7 @@ export function ProjectCard({ project, isAdmin }: { project: Project; isAdmin: b
             )}
 
             <div className="mt-4 flex items-center justify-between border-t border-stone-100 pt-3 text-xs text-stone-50 dark:border-stone-800 dark:text-stone-400">
-                <span>{project._count.members} members · {project._count.tasks} tasks</span>
+                <span>{project._count?.members} members · {project._count?.tasks} tasks</span>
                 {fmt(project.endDate) && <span>Due {fmt(project.endDate)}</span>}
             </div>
 
